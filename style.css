@@ -14,3 +14,9 @@ th { background: #ece7fb; }
 .box { background:#fff; border-left: 4px solid var(--gold); padding: 12px 16px; margin: 16px 0; border-radius: 6px; }
 footer { text-align:center; color:#777; font-size:.85rem; padding: 20px; }
 nav a { color:#fff; margin-right: 16px; }
+.langs { font-size: 1.05rem; }
+.langs a { color: var(--violet); font-weight: 600; }
+section[dir="rtl"] th, section[dir="rtl"] td { text-align: right; }
+section[dir="rtl"] .box { border-left: none; border-right: 4px solid var(--gold); }
+.lang-title { font-size: 1.5rem; margin-top: 8px; }
+hr { border: none; border-top: 2px solid #ddd6f3; margin: 40px 0; }
